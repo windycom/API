@@ -1,0 +1,13 @@
+#windy #mobile-ovr-select,
+#windy #embed-zoom,
+#windy #legend-mobile,
+#windy #bottom {
+    display: none;
+}
+
+#windy #logo-wrapper {
+    top: auto;
+    bottom: 10px;
+    left: 15px;
+    transform: none;
+}
